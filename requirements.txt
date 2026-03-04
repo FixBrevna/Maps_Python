@@ -1,0 +1,6 @@
+fastapi[all]
+asyncpg
+sqlalchemy
+python-dotenv
+geoalchemy2
+aiosqlite
